@@ -1,0 +1,22 @@
+SYSTEM DEFINITIONS
+
+IDEA:
+Product concept exists but no folder has been created.
+
+IN PROGRESS:
+Folder created and content/design work has started.
+
+DESIGNED:
+PDF layout and cover are created.
+
+READY TO UPLOAD:
+Final PDF, cover, thumbnail, and listing copy are ready.
+
+PUBLISHED:
+Product has been uploaded to at least one sales platform.
+
+MARKETING CREATED:
+Social captions, video prompts, hashtags, and pin content are created.
+
+COMPLETED:
+PDF is exported, uploaded, marketed, tracked, and saved in final folders.

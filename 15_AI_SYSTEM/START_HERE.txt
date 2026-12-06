@@ -1,0 +1,24 @@
+START HERE — PDF-GOLDMINE
+
+Use this folder as your business operating system.
+
+Main folders:
+01_BRAND = brand rules
+02_PDF_PROJECTS = active PDF projects
+05_SOCIAL_MEDIA = content system
+06_UPLOAD_READY = products ready to publish
+07_AUTOMATIONS = scripts and settings
+09_SALES_DATA = trackers and databases
+10_WEBSITE = website copy and links
+11_TEMPLATES = reusable product templates
+15_AI_SYSTEM = instructions, documentation, workflow
+
+Default workflow:
+1. Start new PDF
+2. Generate content
+3. Design in Canva
+4. Export assets
+5. Upload product
+6. Create marketing
+7. Track status
+8. Mark complete

@@ -1,0 +1,57 @@
+PDF-GOLDMINE COMPLETE OPERATING GUIDE
+
+MAIN BUTTON:
+Desktop\PDF_GOLDMINE_COMMAND_CENTER.bat
+
+USE THIS FIRST EVERY TIME.
+
+OPTION 1 — START NEW PDF:
+Creates a new product folder, prompt files, Canva prompt, upload checklist, and tracker row.
+
+OPTION 2 — REVIEW SETTINGS:
+Shows your saved default brand and product settings.
+
+OPTION 3 — CHANGE SETTINGS:
+Changes your defaults only after confirmation.
+
+OPTION 4 — DASHBOARD:
+Shows products, status, and missing pieces.
+
+OPTION 5 — SCORE PRODUCT:
+Grades product quality before publishing.
+
+OPTION 6 — FINISH PRODUCT:
+Saves lessons learned, marks product complete, and archives it.
+
+OPTION 7 — CHECK SYSTEM:
+Checks if required folders, files, scripts, trackers, and settings exist.
+
+OPTION 8 — BACKUP:
+Creates a full backup zip.
+
+DAILY WORKFLOW:
+1. Open Command Center
+2. Start New PDF
+3. Use MASTER_CREATION_PROMPT.txt in ChatGPT
+4. Use CANVA_DESIGN_PROMPT.txt in Canva
+5. Export PDF, cover, thumbnail, mockup
+6. Upload to platforms
+7. Create social content
+8. Score product
+9. Finish product
+10. Backup system
+
+A PDF IS COMPLETE ONLY WHEN:
+- Final PDF exists
+- Cover exists
+- Thumbnail exists
+- Mockup exists
+- Listing copy exists
+- Product uploaded
+- Marketing content created
+- Tracker updated
+- Lessons learned saved
+- Product archived
+
+DO NOT KEEP BUILDING INFRASTRUCTURE AFTER THIS.
+Use the machine to create and publish products.

@@ -1,0 +1,29 @@
+# Backups
+00_BACKUPS/
+*.zip
+
+# Private business data
+09_SALES_DATA/
+PRIVATE_SETUP_NOTES.txt
+*.csv
+
+# Final products / assets
+04_FINAL_EXPORTS/
+06_UPLOAD_READY/
+14_ARCHIVE/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Local settings that may contain links/accounts
+07_AUTOMATIONS/SETTINGS/DEFAULT_SETTINGS.json
+
+# Windows junk
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log

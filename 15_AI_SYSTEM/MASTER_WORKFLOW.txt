@@ -1,0 +1,48 @@
+PDF-GOLDMINE MASTER WORKFLOW
+
+STEP 1:
+Run START_NEW_PDF.
+
+STEP 2:
+Answer product-specific questions.
+
+STEP 3:
+Use generated MASTER_CREATION_PROMPT in ChatGPT.
+
+STEP 4:
+Use CANVA_DESIGN_PROMPT in Canva.
+
+STEP 5:
+Export:
+- Final PDF
+- Cover PNG
+- Thumbnail PNG
+- Mockup PNG
+
+STEP 6:
+Save files into the product folder.
+
+STEP 7:
+Use generated listing copy for Gumroad, Payhip, Koji, and website.
+
+STEP 8:
+Use generated social content for Pinterest, TikTok, Instagram, Facebook, and YouTube Shorts.
+
+STEP 9:
+Update sales tracker.
+
+STEP 10:
+Complete FINAL_DONE_CHECKLIST.
+
+STEP 11:
+Move final files to upload-ready and archive when finished.
+
+COMPLETED MEANS:
+- PDF exported
+- Cover exported
+- Thumbnail exported
+- Mockup created
+- Product uploaded
+- Marketing content created
+- Sales tracker updated
+- Final checklist complete

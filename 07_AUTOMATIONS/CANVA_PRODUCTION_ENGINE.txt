@@ -1,0 +1,70 @@
+CANVA PRODUCTION ENGINE
+
+PURPOSE:
+Create consistent, premium, sellable PDF designs for ResetPrintables.
+
+BRAND STYLE:
+- Soft cream background
+- Sage green accents
+- Dusty blush optional
+- Elegant serif headings
+- Clean sans-serif body text
+- Minimal botanical details
+- Calm, spacious, premium feel
+
+PDF FORMAT:
+- US Letter 8.5 x 11
+- Printable
+- Mobile-friendly
+- No clutter
+- No harsh colors
+- No grids
+- No trackers
+
+STANDARD JOURNAL LAYOUT:
+- Cover page
+- Intro page
+- How to use page
+- Two prompts per page
+- Each prompt gets half a page
+- Each prompt includes:
+  1. Day label
+  2. Deep reflection prompt
+  3. Short quote
+  4. Fun fact
+  5. Large blank writing space
+- 4 weekly reflection pages
+- Bonus page
+- Thank you page
+
+QUALITY RULES:
+- No blank pages
+- No tight spacing
+- No repeated layouts that look lazy
+- No oversized decorative elements
+- Day labels centered
+- Pages should feel calm, readable, and valuable
+
+CANVA PROMPT TEMPLATE:
+Create a premium minimalist printable journal design for ResetPrintables.
+
+Use:
+- US Letter size
+- Soft cream background
+- Sage green accents
+- Elegant serif headings
+- Clean sans-serif body font
+- Gentle botanical details
+- Large whitespace
+- Two prompts per page
+- Calm self-care aesthetic
+
+Avoid:
+- Grids
+- Trackers
+- Loud colors
+- Busy backgrounds
+- Corporate style
+- Crowded pages
+
+The design should feel soft, emotionally calming, premium, printable, and easy to write in.

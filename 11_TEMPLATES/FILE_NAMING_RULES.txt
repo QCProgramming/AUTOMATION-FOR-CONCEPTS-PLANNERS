@@ -1,0 +1,22 @@
+﻿PDF GOLDMINE FILE NAMING RULES
+
+PDF Products:
+PRODUCTNAME_VERSION_STATUS.pdf
+
+Example:
+OverthinkingDetox_V1_FINAL.pdf
+
+Images:
+PRODUCTNAME_THUMBNAIL_01.jpg
+PRODUCTNAME_MOCKUP_01.jpg
+PRODUCTNAME_COVER_01.png
+
+Folders:
+Use clear product names with no random duplicates.
+
+Status Labels:
+DRAFT
+EDITING
+FINAL
+UPLOAD_READY
+ARCHIVE

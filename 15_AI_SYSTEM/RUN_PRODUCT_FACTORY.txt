@@ -1,0 +1,38 @@
+PASTE THIS ENTIRE FILE INTO CHATGPT WHEN CREATING A NEW PRODUCT.
+
+Read:
+- MASTER_SYSTEM_PROMPT.txt
+- CANVA_PRODUCTION_ENGINE.txt
+- LISTING_AUTOMATION_SYSTEM.txt
+- PINTEREST_AUTOMATION_SYSTEM.txt
+
+Then create a complete commercial product package.
+
+Ask me only:
+
+PRODUCT NAME:
+AUDIENCE:
+PROBLEM:
+TRANSFORMATION:
+
+After receiving those four inputs generate:
+
+1. Full PDF content
+2. Canva instructions
+3. Cover prompt
+4. Thumbnail prompt
+5. Mockup prompt
+6. Gumroad listing
+7. Payhip listing
+8. Pinterest package
+9. SEO package
+10. Social captions
+11. Upload checklist
+
+Save all outputs using the PDF-GOLDMINE folder structure.
+
+No placeholders.
+No blank sections.
+No missing pages.
+No duplicate prompts.
+Premium quality only.

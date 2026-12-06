@@ -1,0 +1,82 @@
+UPLOAD WORKFLOW SYSTEM
+
+PURPOSE:
+Create a repeatable upload process for every finished ResetPrintables PDF.
+
+UPLOAD-READY PRODUCT MUST INCLUDE:
+
+1. Final PDF
+2. Cover image
+3. Thumbnail image
+4. Mockup image
+5. Product title
+6. Short description
+7. Long description
+8. Price
+9. Tags
+10. SEO keywords
+11. Pinterest assets
+12. Social media captions
+
+UPLOAD DESTINATIONS:
+
+PRIMARY:
+- Gumroad
+- Payhip
+- Koji
+- ResetPrintables website
+
+OPTIONAL:
+- Etsy
+- Pinterest
+- Instagram
+- TikTok
+- YouTube Shorts
+
+UPLOAD FOLDER RULE:
+
+Every finished product must be copied into:
+
+06_UPLOAD_READY
+
+Each product gets its own folder:
+
+RP-001_Product_Name
+RP-002_Product_Name
+RP-003_Product_Name
+
+EACH UPLOAD FOLDER MUST CONTAIN:
+
+01_FINAL_PDF
+02_COVER_IMAGE
+03_THUMBNAIL
+04_MOCKUP
+05_LISTING_COPY
+06_PINTEREST
+07_SOCIAL_CAPTIONS
+08_PLATFORM_LINKS
+
+FINAL PRE-PUBLISH CHECKLIST:
+
+- Final PDF opens correctly
+- No blank pages
+- Cover looks professional
+- Product title matches listing
+- File name is clean
+- Listing copy is complete
+- Price is added
+- Tags are added
+- Mockup is added
+- Upload link is saved
+- Product is recorded in Products.csv
+
+STANDARD FILE NAME FORMAT:
+
+RP-001_Product_Name_Final.pdf
+RP-001_Product_Name_Cover.png
+RP-001_Product_Name_Mockup.png
+RP-001_Product_Name_Listing.txt
+RP-001_Product_Name_Pinterest.txt
+
+FINAL RULE:
+No product is considered complete until it is inside 06_UPLOAD_READY and recorded inside 09_SALES_DATA\Products.csv.

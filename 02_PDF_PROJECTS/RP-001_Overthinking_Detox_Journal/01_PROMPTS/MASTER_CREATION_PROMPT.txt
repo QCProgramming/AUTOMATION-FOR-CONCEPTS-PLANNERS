@@ -1,0 +1,47 @@
+COPY THIS INTO CHATGPT TO REBUILD OR IMPROVE RP-001:
+
+Create a complete premium sellable PDF product for ResetPrintables.
+
+Title:
+30-Day Overthinking Detox Journal
+
+Audience:
+People who struggle with overthinking, mental clutter, anxiety, indecision, and emotional overwhelm.
+
+Transformation:
+Help users reduce mental noise, gain clarity, organize thoughts, and build a calmer mindset over 30 days.
+
+Generate:
+1. Cover page
+2. Detailed introduction page
+3. How to use page
+4. 30 days of journal content
+5. 4 weekly reflection pages
+6. Bonus page: 10 Calming Techniques for Overthinkers
+7. Thank you page
+8. Canva design instructions
+9. Canva cover prompt
+10. Thumbnail prompt
+11. Mockup prompt
+12. Listing copy
+13. SEO tags
+14. Social captions
+15. Video prompts
+
+Formatting:
+- US Letter
+- Two prompts per page
+- Day label
+- Deep journal prompt
+- Short quote
+- Fun fact
+- Large writing space
+- Soft cream background
+- Sage green accents
+- Elegant serif headings
+- Minimalist layout
+- Printable
+- Mobile friendly
+- No grids
+- No trackers
+- No blank pages

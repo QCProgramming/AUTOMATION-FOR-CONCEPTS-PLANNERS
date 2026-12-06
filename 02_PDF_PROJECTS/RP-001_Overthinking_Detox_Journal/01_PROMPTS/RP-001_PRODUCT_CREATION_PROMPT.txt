@@ -1,0 +1,69 @@
+Create a complete premium sellable PDF product for ResetPrintables.
+
+PRODUCT ID:
+RP-001
+
+PRODUCT TITLE:
+30-Day Overthinking Detox Journal
+
+AUDIENCE:
+People who feel mentally overwhelmed, stuck in repetitive thoughts, emotionally drained, or unable to quiet their mind.
+
+PAIN POINT:
+Overthinking, mental clutter, emotional spiraling, decision fatigue, and difficulty feeling calm.
+
+TRANSFORMATION:
+Help the user slow down, organize their thoughts, reduce mental noise, and build emotional clarity over 30 days.
+
+FORMAT:
+- Printable PDF journal
+- US Letter size
+- 30-day guided journal
+- Two prompts per page
+- Each prompt includes:
+  1. Centered day label
+  2. Deep journal prompt
+  3. Short quote
+  4. Relevant fun fact
+  5. Half-page blank writing space
+- Include cover page
+- Include detailed intro page
+- Include how-to-use page
+- Include 4 weekly reflection pages
+- Include bonus calming tools page
+- Include thank you page
+
+STYLE:
+- Calm
+- Minimalist
+- Premium
+- Soft cream background
+- Sage green accents
+- Dusty blush optional
+- Elegant serif headings
+- Clean body text
+- No grids
+- No trackers
+- No clutter
+- No blank pages
+
+OUTPUT REQUIRED:
+1. Full PDF page-by-page content
+2. Canva layout instructions
+3. Cover prompt
+4. Thumbnail prompt
+5. Mockup prompt
+6. Gumroad listing
+7. Payhip listing
+8. Pinterest titles
+9. Pinterest descriptions
+10. Social media captions
+11. SEO keywords
+12. Final quality-control checklist
+
+QUALITY RULES:
+- Do not repeat prompts
+- Do not use generic filler
+- Do not make medical claims
+- Do not promise cures
+- Every page must feel useful, calming, and commercially valuable

@@ -1,0 +1,76 @@
+LISTING AUTOMATION SYSTEM
+
+PURPOSE:
+Create upload-ready product listings for every ResetPrintables PDF.
+
+EVERY LISTING MUST INCLUDE:
+
+1. Product Title
+2. Short Hook
+3. Product Promise
+4. Who It Is For
+5. What Is Included
+6. Emotional Benefit
+7. Practical Benefit
+8. File Details
+9. Suggested Price
+10. SEO Keywords
+11. Tags
+12. Short Description
+13. Long Description
+14. Refund/Use Note
+
+LISTING STYLE:
+- Clear
+- Calm
+- Trustworthy
+- Benefit-focused
+- Not exaggerated
+- No fake guarantees
+- No medical claims
+- No income claims
+
+DEFAULT PRODUCT DETAILS:
+- Digital download
+- Printable PDF
+- US Letter size
+- Instant access
+- No physical product shipped
+- Personal use only
+
+SALES COPY TEMPLATE:
+
+TITLE:
+[Product Name]
+
+SHORT HOOK:
+A calming printable journal designed to help you [desired transformation].
+
+DESCRIPTION:
+This printable PDF was created for people who feel [pain point] and want a simple, gentle way to feel [desired outcome].
+
+Inside, you will find:
+- 30 guided reflection prompts
+- Short quotes
+- Helpful fun facts
+- Weekly reflection pages
+- Bonus support page
+- Thank you page
+
+This product is best for:
+- [Audience 1]
+- [Audience 2]
+- [Audience 3]
+
+File details:
+- PDF format
+- US Letter size
+- Printable
+- Digital download only
+- No physical item shipped
+
+SUGGESTED PRICE:
+$7-$17 depending on niche strength and bundle value.
+
+TAGS:
+printable journal, self care printable, mindfulness PDF, guided journal, digital download, emotional wellness, reflection journal
