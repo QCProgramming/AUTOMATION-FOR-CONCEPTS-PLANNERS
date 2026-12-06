@@ -1,0 +1,18 @@
+MASTER BUNDLE ENGINE PROMPT
+
+Take any PDF product and suggest profitable bundles.
+
+Generate:
+1. Bundle name
+2. Bundle theme
+3. Which PDFs belong inside
+4. Ideal price
+5. Bundle sales angle
+6. Bundle description
+7. Upsell copy
+8. Cross-sell recommendations
+9. Lead magnet idea
+10. Thank-you page upsell text
+
+Goal:
+Increase average order value and organize related products.

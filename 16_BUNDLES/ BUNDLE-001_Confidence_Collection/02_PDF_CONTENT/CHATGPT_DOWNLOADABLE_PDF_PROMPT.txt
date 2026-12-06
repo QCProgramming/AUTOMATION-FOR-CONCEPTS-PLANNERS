@@ -1,0 +1,38 @@
+COPY INTO CHATGPT — CREATE DOWNLOADABLE PDF
+
+Create a complete, premium, sellable, downloadable PDF product.
+
+Product:
+Confidence Collection
+
+Audience:
+People struggling with low confidence, self-doubt, fear of judgment, and lack of self-trust
+
+Problem:
+They feel stuck, unsure of themselves, and afraid to take confident action
+
+Transformation:
+ Build confidence, self-worth, self-trust, and emotional courage
+
+Type:
+Bundle
+
+Price:
+29.99
+
+Bonus:
+7-Day Confidence Quick Start Guide
+
+Requirements:
+- Generate the full PDF content in organized page-by-page format.
+- Include cover page, introduction, how-to-use page, main content, bonus page, thank-you page.
+- Design it cleanly in ResetPrintables style.
+- Make it printable and mobile-friendly.
+- Use soft cream, sage green, blush, warm beige, and soft gray.
+- Use elegant headings and clean body text.
+- No blank pages.
+- No clutter.
+- No grids unless specifically useful.
+- If this is a journal, use two prompts per page with generous writing space.
+- At the end, create a downloadable PDF file if possible.
+- Also create DOCX text if possible.

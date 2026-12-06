@@ -1,0 +1,43 @@
+PDF-GOLDMINE MASTER SYSTEM GUIDE
+
+STEP 1:
+Run NEW_PRODUCT_WIZARD.bat
+
+STEP 2:
+Choose product or bundle.
+
+STEP 3:
+Answer the guided questions.
+
+STEP 4:
+Use the generated ChatGPT PDF prompt.
+
+STEP 5:
+Generate downloadable PDF content.
+
+STEP 6:
+Use Canva prompt for better design.
+
+STEP 7:
+Create cover, thumbnail, and mockup.
+
+STEP 8:
+Generate listing copy.
+
+STEP 9:
+Generate content package.
+
+STEP 10:
+Generate bundle and lead magnet suggestions.
+
+STEP 11:
+Upload to Gumroad, Payhip, and website.
+
+STEP 12:
+Post content to Pinterest, Instagram, TikTok, YouTube, Facebook, and Threads.
+
+STEP 13:
+Run quality gate.
+
+STEP 14:
+Mark product complete only when everything is done.

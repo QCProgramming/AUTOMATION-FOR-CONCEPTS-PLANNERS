@@ -1,0 +1,27 @@
+BUNDLE TEST WORKFLOW
+
+Test Bundle:
+BUNDLE-001_Confidence_Collection
+
+Suggested Products:
+- 30-Day Confidence Reset Journal
+- Self-Worth Reset Journal
+- Inner Critic Detox Journal
+- Fear of Judgment Journal
+- Self-Trust Journal
+
+Bundle Goal:
+Help buyers rebuild confidence, self-worth, and emotional courage.
+
+Bundle Price:
+.99-.99
+
+Required Bundle Assets:
+[ ] Bundle intake
+[ ] Bundle cover
+[ ] Bundle listing
+[ ] Bundle mockup
+[ ] Bundle upload folder
+[ ] Bundle marketing kit
+[ ] Bundle upsell copy
+[ ] Bundle completion checklist

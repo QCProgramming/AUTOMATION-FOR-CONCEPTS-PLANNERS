@@ -1,0 +1,26 @@
+AI VIDEO CONTENT SYSTEM
+
+For every PDF product, create:
+
+1. 5 short-form video hooks
+2. 5 voiceover scripts
+3. 5 AI video prompts
+4. 5 caption sets
+5. 5 call-to-actions
+
+Video formats:
+- 7 second hook video
+- 15 second problem/solution video
+- 30 second product showcase
+- aesthetic quote video
+- before/after transformation video
+
+Tools may include:
+Canva
+CapCut
+Runway
+Pika
+Kling
+Sora
+VEED
+InVideo

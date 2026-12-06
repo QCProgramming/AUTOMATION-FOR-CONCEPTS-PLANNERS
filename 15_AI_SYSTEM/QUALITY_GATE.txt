@@ -1,0 +1,24 @@
+QUALITY GATE
+
+A product is NOT complete until all are done:
+
+[ ] PDF created
+[ ] PDF saved
+[ ] Cover created
+[ ] Thumbnail created
+[ ] Mockup created
+[ ] Listing copy created
+[ ] Gumroad upload ready
+[ ] Payhip upload ready
+[ ] Website section ready
+[ ] Pinterest content created
+[ ] TikTok content created
+[ ] Instagram content created
+[ ] YouTube content created
+[ ] Bundle suggestion created
+[ ] Lead magnet created if selected
+[ ] Final files saved
+[ ] Product status updated
+
+If anything is missing:
+STATUS = INCOMPLETE

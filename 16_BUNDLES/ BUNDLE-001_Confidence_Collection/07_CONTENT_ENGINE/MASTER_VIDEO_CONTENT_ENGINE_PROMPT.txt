@@ -1,0 +1,38 @@
+MASTER VIDEO CONTENT ENGINE PROMPT
+RESETPRINTABLES VERSION
+
+Product Name:
+Confidence Collection
+
+Target Audience:
+People struggling with low confidence, self-doubt, fear of judgment, and lack of self-trust
+
+Transformation:
+ Build confidence, self-worth, self-trust, and emotional courage
+
+Product Description:
+They feel stuck, unsure of themselves, and afraid to take confident action
+
+Generate:
+1. Content strategy
+2. 10 TikTok ideas
+3. 10 Instagram Reel ideas
+4. 10 YouTube Shorts ideas
+5. 20 Pinterest titles
+6. 20 Pinterest descriptions
+7. 20 Pinterest keyword sets
+8. 10 Facebook posts
+9. 10 Threads posts
+10. CapCut instructions
+11. Canva asset concepts
+12. 30-day content calendar
+13. CTA bank
+14. Hook bank
+
+Assume:
+- ChatGPT
+- Canva Free
+- CapCut Free
+- Gumroad
+- Payhip
+- Website

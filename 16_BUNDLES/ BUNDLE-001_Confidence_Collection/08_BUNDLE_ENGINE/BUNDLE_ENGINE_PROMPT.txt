@@ -1,0 +1,22 @@
+BUNDLE ENGINE PROMPT
+
+Product:
+Confidence Collection
+
+Audience:
+People struggling with low confidence, self-doubt, fear of judgment, and lack of self-trust
+
+Transformation:
+ Build confidence, self-worth, self-trust, and emotional courage
+
+Generate:
+1. Bundle ideas
+2. Bundle name
+3. Related PDFs that should go inside
+4. Bundle price
+5. Bundle sales angle
+6. Bundle product description
+7. Upsell copy
+8. Cross-sell recommendations
+9. Lead magnet idea
+10. Thank-you page upsell text

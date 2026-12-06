@@ -1,0 +1,39 @@
+MASTER CREATION PROMPT
+
+Create a complete premium sellable PDF product package for ResetPrintables.
+
+REQUIRED OUTPUTS:
+1. Product title
+2. Audience
+3. Pain point
+4. Transformation
+5. Cover page copy
+6. Detailed introduction page
+7. How-to-use page
+8. Full PDF content
+9. Weekly reflection pages
+10. Bonus page
+11. Thank-you page
+12. Canva design instructions
+13. Canva cover prompt
+14. Thumbnail prompt
+15. Mockup prompt
+16. Gumroad listing
+17. Payhip listing
+18. Koji listing
+19. SEO keywords
+20. Pinterest captions
+21. Instagram captions
+22. Upload checklist
+23. Quality-control checklist
+
+QUALITY RULES:
+- High perceived value
+- Emotionally specific
+- Clear customer transformation
+- No generic filler
+- Printable
+- Mobile friendly
+- Clean minimalist design
+- Strong sales copy
+- No blank pages

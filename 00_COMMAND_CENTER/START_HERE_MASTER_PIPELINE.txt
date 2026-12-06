@@ -1,0 +1,55 @@
+PDF-GOLDMINE MASTER PIPELINE
+
+START HERE EVERY TIME.
+
+STEP 1 — PICK PRODUCT
+Open:
+00_COMMAND_CENTER\PRODUCT_QUEUE.txt
+
+STEP 2 — CREATE PRODUCT FOLDER
+Run:
+START_FACTORY.bat
+
+STEP 3 — GENERATE PRODUCT PACKAGE
+Open the new product folder.
+Copy MASTER_CREATION_PROMPT.txt into ChatGPT.
+
+STEP 4 — CREATE DESIGN
+Paste Canva prompt into Canva.
+Use ResetPrintables template.
+
+STEP 5 — EXPORT FILES
+Save:
+PDF ? 03_EXPORTS
+Thumbnail ? 04_THUMBNAILS
+Mockup ? 05_MOCKUPS
+Upload files ? 06_UPLOADS
+Final version ? 08_FINAL
+
+STEP 6 — QUALITY CHECK
+Open:
+09_QC\QC_CHECKLIST.txt
+
+Do not publish unless every box is complete.
+
+STEP 7 — UPLOAD
+Upload to:
+Gumroad
+Payhip
+Koji
+
+STEP 8 — MARKET
+Post/schedule:
+Pinterest
+Instagram
+Facebook
+Threads
+
+STEP 9 — TRACK RESULTS
+Update:
+09_SALES_DATA\MASTER_PRODUCT_DATABASE.csv
+
+PIPELINE RULE:
+One product moves from start to finish before starting another.
+No scattered work.
+No unfinished products.

@@ -1,0 +1,19 @@
+LISTING COPY PROMPT
+
+Create sales copy for:
+
+Confidence Collection
+
+Generate:
+1. Gumroad title
+2. Payhip title
+3. Short description
+4. Full product description
+5. What's included
+6. Who this is for
+7. Benefits
+8. Digital download disclaimer
+9. Personal-use note
+10. 20 SEO tags
+11. 5 alternate titles
+12. Website product section copy

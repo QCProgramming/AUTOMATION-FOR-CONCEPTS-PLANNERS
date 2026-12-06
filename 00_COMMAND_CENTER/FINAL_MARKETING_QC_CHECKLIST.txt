@@ -1,0 +1,21 @@
+FINAL MARKETING QC CHECKLIST
+
+[ ] Product has clear pain-point headline
+[ ] Product has Gumroad listing
+[ ] Product has Payhip listing
+[ ] Product has Koji listing
+[ ] Product has SEO keywords
+[ ] Product has Pinterest pin titles
+[ ] Product has Pinterest descriptions
+[ ] Product has Instagram captions
+[ ] Product has TikTok/Reels scripts
+[ ] Product has AI video prompts
+[ ] Product has email promo
+[ ] Product has blog post
+[ ] Product has bundle suggestion
+[ ] Product has mockup
+[ ] Product has thumbnail
+[ ] Product has launch plan
+[ ] Product has tracking row in sales database
+
+DO NOT LAUNCH UNTIL ALL MARKETING ASSETS ARE COMPLETE.

@@ -1,0 +1,34 @@
+MASTER CREATION PROMPT
+
+Create a complete premium sellable PDF product package for ResetPrintables.
+
+Product Name: 30-Day Confidence Reset Journal
+
+Generate:
+1. Full PDF content
+2. Cover copy
+3. Canva design instructions
+4. Canva cover prompt
+5. Thumbnail prompt
+6. Mockup prompt
+7. Gumroad listing
+8. Payhip listing
+9. Koji listing
+10. SEO keywords
+11. Pinterest captions
+12. Instagram captions
+13. Facebook captions
+14. Threads captions
+15. Bundle ideas
+16. Upload checklist
+17. Quality-control checklist
+
+Rules:
+- Premium quality
+- Clear customer transformation
+- Emotionally specific
+- Printable
+- Mobile friendly
+- Minimalist ResetPrintables style
+- No generic filler
+- No blank pages

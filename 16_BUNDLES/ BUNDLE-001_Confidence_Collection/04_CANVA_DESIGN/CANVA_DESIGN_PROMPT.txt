@@ -1,0 +1,26 @@
+COPY INTO CANVA
+
+Create a premium printable PDF design for:
+
+Confidence Collection
+
+Style:
+Minimalist, calming, premium, soft neutral, elegant, spacious.
+
+Use:
+- Soft cream background
+- Sage green accents
+- Elegant serif headings
+- Clean sans-serif body text
+- Large readable spacing
+- Mobile-friendly layout
+- Printable US Letter design
+
+Create:
+1. Cover
+2. Intro
+3. How-to-use
+4. Main content pages
+5. Bonus page
+6. Thank-you page
+7. Export-ready PDF layout

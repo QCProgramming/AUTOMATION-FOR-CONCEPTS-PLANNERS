@@ -1,0 +1,12 @@
+RESET PRINTABLES DAILY START
+
+1. Open PRODUCT_QUEUE.txt
+2. Pick the next product
+3. Run the product factory script
+4. Generate product content
+5. Create Canva design
+6. Export PDF, cover, thumbnail, mockup
+7. Complete QC checklist
+8. Upload to Gumroad / Payhip / Koji
+9. Create social posts
+10. Record analytics
